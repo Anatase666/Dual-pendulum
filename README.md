@@ -1,4 +1,4 @@
-# Double Pendulum -- Interactive Chaos Simulation
+# Double Pendulum - Interactive Chaos Simulation
 
 A double pendulum simulation (VPython) where you **set the initial
 angles with the mouse** right inside the visualization window, together
