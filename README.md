@@ -1,4 +1,4 @@
-# 🎯 Double Pendulum -- Interactive Chaos Simulation
+# Double Pendulum -- Interactive Chaos Simulation
 
 A double pendulum simulation (VPython) where you **set the initial
 angles with the mouse** right inside the visualization window, together
@@ -15,7 +15,7 @@ button in the scene.
 
 ![double pendulum divergence](https://upload.wikimedia.org/wikipedia/commons/7/78/Double-pendulum.svg)
 
-> ⚠️ A small terminology note on the problem statement: the double
+>  A small terminology note on the problem statement: the double
 > pendulum is a classic example of a **nonlinear**, not linear,
 > dynamical system. It is precisely the nonlinearity of the coupling
 > between the two angles that produces chaos -- in a linear system a
