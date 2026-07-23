@@ -161,4 +161,4 @@ double-pendulum/
 
 ## License
 
-MIT -- see the `LICENSE` file.
+MIT - see the `LICENSE` file.
