@@ -161,4 +161,4 @@ double-pendulum/
 
 ## License
 
-Released under the [MIT License] (LICENSE) — see the file for details.
+Released under the [MIT License](LICENSE) — see the file for details.
